@@ -1,0 +1,14 @@
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: mongo_unsta
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+volumes:
+  mongo_data:
+
+  # Username dangeloruben99_db_user
+  # Pass: vXYS1gkQxO5qIVmD
