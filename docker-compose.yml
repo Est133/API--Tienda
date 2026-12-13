@@ -9,6 +9,3 @@ services:
 
 volumes:
   mongo_data:
-
-  # Username dangeloruben99_db_user
-  # Pass: vXYS1gkQxO5qIVmD

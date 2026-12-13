@@ -12,7 +12,7 @@ const tabletsRouter = require('./Routers/Tablets');
 const app = express();
 const PORT = process.env.PORT || 3232;
 
-// Middlewares globales
+//Aquí van los middlewares globales
 app.use(cors());
 app.use(express.json());
 
