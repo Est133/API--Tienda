@@ -1,7 +1,7 @@
 services:
   mongodb:
     image: mongo:7.0
-    container_name: mongo_unsta
+    container_name: mongo_servicio_tienda
     ports:
       - "27017:27017"
     volumes:
