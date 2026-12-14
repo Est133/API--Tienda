@@ -27,6 +27,10 @@ app.use('/api/celulares', celularesRouter);
 app.use('/api/notebooks', notebooksRouter);
 app.use('/api/tablets', tabletsRouter);
 
+app.use((req, res) => {
+    res.status(404).json({ error: 'Ruta no encontrada' });
+});
+
 app.listen(PORT, () => {
     console.log(`Servidor APP corriendo en puerto ${PORT}`);
     console.log(`Documentación Swagger disponible en http://localhost:${PORT}/api-docs`);
